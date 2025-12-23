@@ -1,0 +1,20 @@
+Design a sensor-based monitoring and control system consisting of three parts:
+
+PART 1: RF Temperature Control
+Design a basic temperature monitoring circuit where a sensor output is compared with a reference. When the temperature exceeds a safe limit, a cooling system is switched ON; otherwise, it remains OFF. An LED may be used to indicate the cooling system state.
+
+PART 2: Pressure Tracking System
+A pressure sensor is modeled as a voltage source with sensitivity 1 V/kPa.
+
+Blue LED turns ON if sensor voltage < 0 V (sensor fault).
+
+Green LED turns ON if 1 V ≤ sensor voltage ≤ 5 V (safe operation).
+
+Red LED turns ON if sensor voltage > 6 V, indicating over-pressure and triggering system shutdown.
+
+PART 3: Chuck Temperature Control
+Design a temperature control system for the chuck using a fan or air-conditioning unit to regulate and maintain the desired operating temperature.
+
+
+
+I lost my .asc files of circuit. So, only thing left is this solution jpeg sent to a friend.

@@ -1,0 +1,5 @@
+make Line follower robot that detects obstacle and stops that is autonomous.
+Make Single arm robot to move obstacles manually from path of Line follower.
+
+All inside a simulation software.
+I used copelliasim for it.
